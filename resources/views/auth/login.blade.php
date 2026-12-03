@@ -4,7 +4,6 @@
 <div class="login">
     <div class="card">
         <h1>Sign in</h1>
-        <p class="meta">Demo accounts: admin, alice, bob or carol at @inventory.test, password "password".</p>
         <form method="post" action="{{ route('login') }}">
             @csrf
             <div class="field">
@@ -19,5 +18,6 @@
             <button class="btn" type="submit">Sign in</button>
         </form>
     </div>
+    <p class="demo-note">Demo accounts: <code>admin@inventory.test</code>, <code>alice@inventory.test</code>, <code>bob@inventory.test</code>, <code>carol@inventory.test</code><br>Password: <code>password</code></p>
 </div>
 @endsection
