@@ -51,7 +51,7 @@ Demo accounts (password `password`): `admin@inventory.test`, `alice@`, `bob@`, `
 ## Tests
 
 ```bash
-php artisan test                       # 36 tests
+php artisan test                       # 43 tests, feature and unit
 scripts/concurrency-check.sh           # parallel HTTP race, see docs/CONCURRENCY.md
 ```
 
